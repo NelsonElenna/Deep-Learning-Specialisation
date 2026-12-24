@@ -34,7 +34,7 @@ The medical results are small experiments on a small, mixed-source collection. T
 ## Running
 
 ```bash
-git clone https://github.com/<NelsonElenna>/deep-learning-specialization.git
+git clone https://github.com/NelsonElenna/deep-learning-specialization.git
 cd deep-learning-specialization
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
